@@ -1,6 +1,8 @@
 # Computer Science Coursework Projects
 
-Projects I built during my Computer Science studies at Lebanese International University, organized by course.
+ Most students leave their old coursework projects behind ,and honestly i don't like leaving something i worked hard on. Therefore, this repository will be only for projects I built during my Computer Science studies at Lebanese International University, organized by course. 
+ **Note**
+ most of the coursework projects require team mates. I will be adding their names to the projects they contributed in. Teamwork is something i can't forget about, and everyone deserves to be credeted for their work.  
 
 ## [Robotics and Design](robotics-and-design/)
 
