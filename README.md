@@ -2,12 +2,12 @@
 
 
 
- Most students leave their old coursework projects behind ,and honestly i don't like leaving something i worked hard on. Therefore, this repository will be only for projects I built during my Computer Science studies at Lebanese International University, organized by course. 
+ Most students leave their old coursework projects behind, and honestly I don't like leaving something I worked hard on. Therefore, this repository will be only for projects I built during my Computer Science studies at Lebanese International University, organized by course. 
  
  ---
  **Note**
  
- Most of the coursework projects require team mates. I will be adding their names to the projects they contributed in. Teamwork is something i can't forget about, and everyone deserves to be credeted for their work.  
+ Most of the coursework projects require teammates. I will be adding their names to the projects they contributed to. Teamwork is something I can't forget about, and everyone deserves to be credited for their work.  
 
 ## [Robotics and Design](robotics-and-design/)
 

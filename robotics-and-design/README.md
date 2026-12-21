@@ -1,8 +1,8 @@
 # Robotics and Design
 
-This course projects require team mates. I will be adding their names to the projects they contributed in. Everyone deserves to be credeted for their work.
+This course's projects require teammates. I will be adding their names to the projects they contributed to. Everyone deserves to be credited for their work.
 
-  Team: Aline alhajjah and maram abou swied.
+  Team: Aline Alhajjah and Maram Abou Swied.
 
 | Project | Tech | Description |
 |---|---|---|
