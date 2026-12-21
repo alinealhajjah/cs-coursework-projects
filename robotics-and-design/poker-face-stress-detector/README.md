@@ -82,3 +82,5 @@ When people get stressed or excited, their skin sweats slightly and conducts ele
 - Calibrating against a personal baseline instead of fixed numbers
 - Running several tasks at once on a microcontroller without `delay()` blocking
 - Working in a team to design, wire and test a full hardware project
+
+
