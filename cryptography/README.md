@@ -1,6 +1,6 @@
 # Cryptography
 
-Projects from my cryptography course (CSCI361).
+Projects from my cryptography course.
 
 Team: Aline Alhajjah and Rama Oweis.
 
