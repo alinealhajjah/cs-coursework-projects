@@ -3,7 +3,7 @@
 An Arduino device that measures stress through the skin and shows it with light and sound. It works as a **mood lamp** that reacts to how calm you are, and as a **"poker face" game** that catches you the moment you lose your cool.
 
 *Course project for Robotics and Design, Lebanese International University.*
-*Team: Aline Alhajjah and Maram Abou Sweid.*
+*Team: Aline Alhajjah and Maram Abou Swied.*
 
 ![Circuit, top view](images/circuit-top-view.jpeg)
 
