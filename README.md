@@ -7,7 +7,7 @@
  ---
  **Note**
  
- most of the coursework projects require team mates. I will be adding their names to the projects they contributed in. Teamwork is something i can't forget about, and everyone deserves to be credeted for their work.  
+ Most of the coursework projects require team mates. I will be adding their names to the projects they contributed in. Teamwork is something i can't forget about, and everyone deserves to be credeted for their work.  
 
 ## [Robotics and Design](robotics-and-design/)
 
