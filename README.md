@@ -15,4 +15,10 @@
 |---|---|---|
 | [Poker Face: Stress Detector](robotics-and-design/poker-face-stress-detector/) | C++, Arduino | A skin-response stress detector that works as a mood lamp and a "poker face" game |
 
+## [Cryptography](cryptography/)
+
+| Project | Tech | Description |
+|---|---|---|
+| [Secure Key Exchange](cryptography/secure-key-exchange/) | Python, PyCryptodome | Diffie-Hellman key exchange that creates a shared AES-256 key, then encrypts and decrypts a message |
+
 More projects coming soon.
