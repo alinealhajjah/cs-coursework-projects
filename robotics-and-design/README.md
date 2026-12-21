@@ -1,6 +1,6 @@
 # Robotics and Design
 
-Hardware and embedded projects from the Robotics and Design course.
+  Team: Aline alhajjah and maram abou swied.
 
 | Project | Tech | Description |
 |---|---|---|
